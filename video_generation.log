@@ -1,0 +1,154 @@
+
+================================================================================
+SMARTCONTENT LAB AI - VIDEO GENERATION
+================================================================================
+Total Videos to Generate: 5
+Output Directory: /app/smartcontentlab-site/videos
+Model: sora-2
+Estimated Total Time: 25-50 minutes
+================================================================================
+
+
+################################################################################
+VIDEO 1/5: Product Demo: 3-in-1 Wireless Charger
+################################################################################
+
+================================================================================
+Generating: /app/smartcontentlab-site/videos/product-demo-charger.mp4
+Duration: 12s | Size: 1280x720 | Model: sora-2
+================================================================================
+
+Prompt: 
+    A sleek, cinematic product demo video of a premium 3-in-1 wireless charger on a minimalist modern desk.
+    
+    Scene 1 (0-3s): Close-up slow-motion shot with soft futuristic blue lighting highl...
+
+Generating video... This may take 5-10 minutes...
+Video generation initiated with ID: video_69c540e538c88190a28574184f4b5a0c09175c9bab8c0a78
+Waiting for video generation to complete (ID: video_69c540e538c88190a28574184f4b5a0c09175c9bab8c0a78)...
+Still processing... (0s elapsed, status: in_progress, progress: 0%)
+Still processing... (11s elapsed, status: queued, progress: 0%)
+Still processing... (23s elapsed, status: queued, progress: 0%)
+Still processing... (38s elapsed, status: in_progress, progress: 10%)
+Still processing... (55s elapsed, status: in_progress, progress: 48%)
+Still processing... (77s elapsed, status: in_progress, progress: 63%)
+Still processing... (102s elapsed, status: in_progress, progress: 76%)
+Still processing... (132s elapsed, status: in_progress, progress: 87%)
+Still processing... (163s elapsed, status: in_progress, progress: 99%)
+Video generation completed!
+No URL in response, constructed download URL: https://integrations.emergentagent.com/llm/openai/v1/videos/video_69c540e538c88190a28574184f4b5a0c09175c9bab8c0a78/content
+Video ready at: https://integrations.emergentagent.com/llm/openai/v1/videos/video_69c540e538c88190a28574184f4b5a0c09175c9bab8c0a78/content
+Downloading video from: https://integrations.emergentagent.com/llm/openai/v1/videos/video_69c540e538c88190a28574184f4b5a0c09175c9bab8c0a78/content
+Final download URL: https://integrations.emergentagent.com/llm/openai/v1/videos/video_69c540e538c88190a28574184f4b5a0c09175c9bab8c0a78/content
+Initial response status: 400
+Error: Final status code: 400
+Response text: {"error":{"message":"Budget has been exceeded! Current cost: 1.2, Max budget: 1.001","type":"budget_exceeded","param":null,"code":"400"}}
+❌ FAILED: No video bytes returned
+
+================================================================================
+
+
+################################################################################
+VIDEO 2/5: Smart LED Home Transformation
+################################################################################
+
+================================================================================
+Generating: /app/smartcontentlab-site/videos/smart-led-transformation.mp4
+Duration: 12s | Size: 1280x720 | Model: sora-2
+================================================================================
+
+Prompt: 
+    A dramatic before-and-after transformation video of a living room using smart LED lighting.
+    
+    Scene 1 (0-5s): A dimly lit, ordinary living room with flat warm overhead lighting. The space ...
+
+Generating video... This may take 5-10 minutes...
+Error initiating video generation: 400 Client Error: Bad Request for url: https://integrations.emergentagent.com/llm/openai/v1/videos
+Response content: {"error":{"code":"insufficient_balance","message":"insufficient balance, please recharge to generate","type":"insufficient_balance"}}
+❌ FAILED: No video bytes returned
+
+================================================================================
+
+
+################################################################################
+VIDEO 3/5: Tech Accessory Lifestyle Ad
+################################################################################
+
+================================================================================
+Generating: /app/smartcontentlab-site/videos/tech-accessory-lifestyle.mp4
+Duration: 12s | Size: 1280x720 | Model: sora-2
+================================================================================
+
+Prompt: 
+    A modern, aspirational lifestyle ad showcasing premium tech accessories seamlessly integrated into a stylish daily routine.
+    
+    Scene 1 (0-3s): Extreme close-up product shot - a premium mini...
+
+Generating video... This may take 5-10 minutes...
+Error initiating video generation: 400 Client Error: Bad Request for url: https://integrations.emergentagent.com/llm/openai/v1/videos
+Response content: {"error":{"code":"insufficient_balance","message":"insufficient balance, please recharge to generate","type":"insufficient_balance"}}
+❌ FAILED: No video bytes returned
+
+================================================================================
+
+
+################################################################################
+VIDEO 4/5: High-Energy Paid Social Ad
+################################################################################
+
+================================================================================
+Generating: /app/smartcontentlab-site/videos/high-energy-social-ad.mp4
+Duration: 12s | Size: 1280x720 | Model: sora-2
+================================================================================
+
+Prompt: 
+    An attention-grabbing, high-energy social media ad with fast cuts and dynamic visuals.
+    
+    Scene 1 (0-2s): Rapid-fire montage of business frustrations - blank uninspired website template gli...
+
+Generating video... This may take 5-10 minutes...
+Error initiating video generation: 400 Client Error: Bad Request for url: https://integrations.emergentagent.com/llm/openai/v1/videos
+Response content: {"error":{"code":"insufficient_balance","message":"insufficient balance, please recharge to generate","type":"insufficient_balance"}}
+❌ FAILED: No video bytes returned
+
+================================================================================
+
+
+################################################################################
+VIDEO 5/5: Our Creative Workflow
+################################################################################
+
+================================================================================
+Generating: /app/smartcontentlab-site/videos/creative-workflow.mp4
+Duration: 12s | Size: 1280x720 | Model: sora-2
+================================================================================
+
+Prompt: 
+    A behind-the-scenes workflow demonstration showing the SmartContent Lab AI creative process from concept to delivery.
+    
+    Scene 1 (0-3s): Fast-paced montage opening - hands typing on keyboar...
+
+Generating video... This may take 5-10 minutes...
+Error initiating video generation: 400 Client Error: Bad Request for url: https://integrations.emergentagent.com/llm/openai/v1/videos
+Response content: {"error":{"code":"insufficient_balance","message":"insufficient balance, please recharge to generate","type":"insufficient_balance"}}
+❌ FAILED: No video bytes returned
+
+================================================================================
+
+
+================================================================================
+GENERATION COMPLETE - SUMMARY
+================================================================================
+
+✅ Successful: 0/5
+❌ Failed: 5/5
+
+❌ Video 1: Product Demo: 3-in-1 Wireless Charger
+❌ Video 2: Smart LED Home Transformation
+❌ Video 3: Tech Accessory Lifestyle Ad
+❌ Video 4: High-Energy Paid Social Ad
+❌ Video 5: Our Creative Workflow
+
+================================================================================
+
+⚠️  5 video(s) failed to generate. Check errors above.
